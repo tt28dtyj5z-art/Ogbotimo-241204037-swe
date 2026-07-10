@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-07-10T00:00:00.000Z" agent="Claude" version="24.7.0" type="device">
+  <diagram name="Ishikawa - High Campus Crime Rate v2" id="ishikawa3">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="Ishikawa (Fishbone) Diagram: High Campus Crime Rate" style="text;html=1;align=center;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="15" width="700" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Spine -->
+        <mxCell id="spine" style="endArrow=block;html=1;strokeWidth=4;strokeColor=#333333;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="525" as="sourcePoint" />
+            <mxPoint x="1300" y="525" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Effect box -->
+        <mxCell id="effect" value="HIGH CAMPUS CRIME RATE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=16;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="475" width="240" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== TOP CATEGORY 1: STUDENTS ===================== -->
+        <mxCell id="cat_students" value="STUDENTS" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="140" y="110" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="students_bone" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#6c8ebf;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="160" as="sourcePoint" />
+            <mxPoint x="430" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="students1" value="Reluctance to report due to social stigma" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="150" y="175" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="students2" value="Peer pressure and gang association" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="180" y="220" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="students3" value="Carrying valuables carelessly (phones, laptops, cash)" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="265" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="students4" value="Ignorance of emergency contact numbers/procedures" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="310" width="260" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== TOP CATEGORY 2: STAFF ===================== -->
+        <mxCell id="cat_staff" value="STAFF" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="520" y="110" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="staff_bone" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#6c8ebf;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="160" as="sourcePoint" />
+            <mxPoint x="730" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="staff1" value="Inconsistent enforcement of hostel/campus rules" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="540" y="185" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="staff2" value="Reluctance to get involved in student matters" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="570" y="235" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="staff3" value="Inadequate security training/briefing for non-academic staff" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="600" y="285" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="staff4" value="No clear reporting hierarchy known to staff" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="630" y="335" width="260" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== TOP CATEGORY 3: LANDLORDS ===================== -->
+        <mxCell id="cat_landlords" value="LANDLORDS" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="900" y="110" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="landlords_bone" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#6c8ebf;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="160" as="sourcePoint" />
+            <mxPoint x="1080" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="landlords1" value="Renting to tenants without proper identification/verification" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="185" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="landlords2" value="Absentee landlords with no on-ground supervision" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="950" y="235" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="landlords3" value="Overcrowding of rooms/apartments beyond capacity" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="980" y="285" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="landlords4" value="Unsecured fencing or compound walls" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="335" width="260" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== BOTTOM CATEGORY 1: SECURITY UNIT ===================== -->
+        <mxCell id="cat_security" value="SECURITY UNIT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="300" y="850" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="security_bone" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#82b366;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="850" as="sourcePoint" />
+            <mxPoint x="480" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="security1" value="Outdated or no communication radios/devices" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="320" y="800" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="security2" value="Poor coordination with local police divisions" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="350" y="750" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="security3" value="Corruption or compromise among security personnel" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="700" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="security4" value="No regular patrol schedule or route mapping" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="410" y="650" width="260" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== BOTTOM CATEGORY 2: SCHOOL MANAGEMENT ===================== -->
+        <mxCell id="cat_mgmt" value="SCHOOL MANAGEMENT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="820" y="850" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="mgmt_bone" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#82b366;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="850" as="sourcePoint" />
+            <mxPoint x="1000" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mgmt1" value="Delayed disciplinary action against offenders" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="840" y="800" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mgmt2" value="No functional emergency/panic alert system on campus" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="870" y="750" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mgmt3" value="Lack of collaboration with community vigilante groups" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="900" y="700" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mgmt4" value="Absence of a central database to track repeat offenders/hotspots" style="text;html=1;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="930" y="650" width="280" height="30" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
